@@ -5,7 +5,6 @@ import 'package:cagampan_mobprog/screens/home_screen.dart';
 import 'package:cagampan_mobprog/screens/newsfeed_screen.dart';
 import 'package:cagampan_mobprog/screens/notification_screen.dart';
 import 'package:cagampan_mobprog/screens/profile_screen.dart';
-import 'package:cagampan_mobprog/screens/friends_screen.dart';
 
 void main() {
   runApp(const MainApp());
@@ -57,8 +56,7 @@ class MainApp extends StatelessWidget {
             ),
 
             // Bottom navigation
-            bottomNavigationBarTheme:
-                const BottomNavigationBarThemeData(
+            bottomNavigationBarTheme: const BottomNavigationBarThemeData(
               backgroundColor: appSurface,
               selectedItemColor: fbPrimary,
               unselectedItemColor: appTextSecondary,
@@ -73,19 +71,15 @@ class MainApp extends StatelessWidget {
             ),
 
             // Default icons
-            iconTheme: const IconThemeData(
-              color: fbSecondary,
-            ),
+            iconTheme: const IconThemeData(color: fbSecondary),
           ),
 
           initialRoute: "/home",
           routes: {
             "/newsfeed": (context) => const NewsfeedScreen(),
             "/home": (context) => const HomeScreen(),
-            "/notification": (context) =>
-                const NotificationScreen(),
+            "/notification": (context) => const NotificationScreen(),
             "/profile": (context) => const ProfileScreen(),
-            "/friends": (context) => const FriendsScreen(),
           },
         );
       },

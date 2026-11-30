@@ -5,7 +5,6 @@ import 'package:cagampan_mobprog/constants.dart';
 import 'package:cagampan_mobprog/screens/newsfeed_screen.dart';
 import 'package:cagampan_mobprog/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:cagampan_mobprog/screens/friends_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -19,12 +18,7 @@ class _HomeScreenState extends State<HomeScreen> {
   final PageController _pageController = PageController();
 
   // Enhancement 2: Dynamic AppBar titles
-  final List<String> _titles = [
-    'Ardently Social',
-    'Friends',
-    'Notifications',
-    'Profile',
-  ];
+  final List<String> _titles = ['Ardently Social', 'Notifications', 'Profile'];
 
   @override
   Widget build(BuildContext context) {
@@ -51,7 +45,6 @@ class _HomeScreenState extends State<HomeScreen> {
         controller: _pageController,
         children: const <Widget>[
           NewsfeedScreen(),
-          FriendsScreen(),
           NotificationScreen(),
           ProfileScreen(),
         ],
@@ -62,7 +55,7 @@ class _HomeScreenState extends State<HomeScreen> {
         },
       ),
 
-      // Enhancement 3: Additional navigation items
+      // Enhancement 3: Additional navigation item
       bottomNavigationBar: BottomNavigationBar(
         type: BottomNavigationBarType.fixed,
         backgroundColor: appSurface,
@@ -75,7 +68,6 @@ class _HomeScreenState extends State<HomeScreen> {
         onTap: _onTappedBar,
         items: const [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
-          BottomNavigationBarItem(icon: Icon(Icons.people), label: 'Friends'),
           BottomNavigationBarItem(
             icon: Icon(Icons.notifications),
             label: 'Notifications',
