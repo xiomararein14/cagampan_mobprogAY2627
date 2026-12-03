@@ -25,3 +25,11 @@ Some of the challenges I encountered were maintaining consistent colors across a
 **Revision Note:**
 
 I made some revisions to my application to better follow the laboratory activity instructions. I removed the Friends screen and simplified the Profile screen into a blank page while retaining its navigation functionality. All other required enhancements remain unchanged.
+
+## Lab Activity 3: Discussion
+
+**Laboratory Discussion: Discuss how you integrate the widgets to another screen. What are the challenges that you’ve encountered and how you addressed it.**
+
+In this laboratory activity, I integrated existing widgets into another screen by reusing the PostCard and CustomInfo widgets in the Profile Screen. The PostCard widget was used to display personalized profile posts, while the CustomInfo widget was used to present personal information in the About Tab. I also used the GridView.count constructor to create a Photos Tab that displays six images in a two-column layout. Through widget reusability, I was able to maintain a consistent design without repeatedly writing the same code.
+
+One of the challenges I encountered was handling both asset and network images while ensuring that the application could still display properly when an image path was empty. I addressed this by modifying the reusable image widgets to identify the image source and provide a fallback when necessary. Another challenge was reusing the CustomInfo widget in the About Tab without affecting the Notification Screen. To resolve this, I added an optional showPostLabel parameter that controls whether the "Post:" label is displayed.

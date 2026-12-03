@@ -18,7 +18,11 @@ class _HomeScreenState extends State<HomeScreen> {
   final PageController _pageController = PageController();
 
   // Enhancement 2: Dynamic AppBar titles
-  final List<String> _titles = ['Ardently Social', 'Notifications', 'Profile'];
+  final List<String> _titles = [
+    'Ardently Social',
+    'Notifications',
+    'Ardently Social',
+  ];
 
   @override
   Widget build(BuildContext context) {

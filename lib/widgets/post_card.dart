@@ -6,7 +6,7 @@ import 'package:cagampan_mobprog/widgets/profile_avatar.dart';
 import 'package:cagampan_mobprog/widgets/post_actions.dart';
 import 'package:material_ui/material_ui.dart';
 
-class NewsfeedCard extends StatelessWidget {
+class PostCard extends StatelessWidget {
   final String userName;
   final String postContent;
   final String date;
@@ -14,7 +14,7 @@ class NewsfeedCard extends StatelessWidget {
   final String? imagePath;
   final String? avatarPath;
 
-  const NewsfeedCard({
+  const PostCard({
     super.key,
     required this.userName,
     required this.postContent,
@@ -49,7 +49,7 @@ class NewsfeedCard extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.start,
               children: [
-                ProfileAvatar(imagePath: avatarPath ?? 'assets/icons/user.jpg'),
+                ProfileAvatar(imagePath: avatarPath),
 
                 SizedBox(width: screenUtilWidth),
 

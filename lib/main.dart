@@ -6,6 +6,8 @@ import 'package:cagampan_mobprog/screens/newsfeed_screen.dart';
 import 'package:cagampan_mobprog/screens/notification_screen.dart';
 import 'package:cagampan_mobprog/screens/profile_screen.dart';
 
+import 'package:material_ui/material_ui.dart' as flutter_material;
+
 void main() {
   runApp(const MainApp());
 }
@@ -23,6 +25,14 @@ class MainApp extends StatelessWidget {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
           title: "Ardently Social",
+          
+          localizationsDelegates: const [
+            flutter_material.DefaultMaterialLocalizations.delegate,
+            DefaultMaterialLocalizations.delegate,
+            DefaultWidgetsLocalizations.delegate,
+          ],
+
+          supportedLocales: const [Locale('en', 'US')],
 
           // Enhancement 5: Coastal Elegance Theme
           theme: ThemeData(

@@ -1,4 +1,4 @@
-import 'package:cagampan_mobprog/widgets/newsfeed_card.dart';
+import 'package:cagampan_mobprog/widgets/post_card.dart';
 import 'package:cagampan_mobprog/constants.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -13,7 +13,8 @@ class NewsfeedScreen extends StatelessWidget {
         'postContent': 'Finding beauty in the little things.',
         'date': 'November 26, 2026',
         'numOfLikes': 128,
-        'avatarPath': 'assets/icons/charlotte.jpg',
+        'avatarPath': '',
+        'imagePath': 'https://i.pinimg.com/736x/5d/88/7a/5d887ad399eedf533c77730f01982474.jpg',
       },
       {
         'userName': 'Amelia Rose',
@@ -110,7 +111,7 @@ class NewsfeedScreen extends StatelessWidget {
         itemBuilder: (context, index) {
           final post = posts[index];
 
-          return NewsfeedCard(
+          return PostCard(
             userName: post['userName'],
             postContent: post['postContent'],
             date: post['date'],

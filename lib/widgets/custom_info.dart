@@ -1,21 +1,24 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:cagampan_mobprog/widgets/custom_text.dart';
+import 'package:cagampan_mobprog/widgets/profile_avatar.dart';
 import 'package:cagampan_mobprog/constants.dart';
 
-class NotificationWidget extends StatelessWidget {
-  const NotificationWidget({
+class CustomInfo extends StatelessWidget {
+  const CustomInfo({
     super.key,
     required this.name,
     required this.post,
     required this.description,
-    required this.avatarPath,
+    this.avatarImage,
+    this.showPostLabel = true,
   });
 
   final String name;
   final String post;
   final String description;
-  final String avatarPath;
+  final String? avatarImage;
+  final bool showPostLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -23,12 +26,8 @@ class NotificationWidget extends StatelessWidget {
       padding: EdgeInsets.all(ScreenUtil().setSp(15)),
       child: Row(
         children: [
-          // User profile picture
-          CircleAvatar(
-            radius: ScreenUtil().setSp(25),
-            backgroundColor: appSurface,
-            backgroundImage: AssetImage(avatarPath),
-          ),
+          // Reusable profile avatar
+          ProfileAvatar(imagePath: avatarImage, radius: ScreenUtil().setSp(25)),
 
           SizedBox(width: ScreenUtil().setSp(12)),
 
@@ -47,7 +46,7 @@ class NotificationWidget extends StatelessWidget {
                 SizedBox(height: ScreenUtil().setHeight(3)),
 
                 CustomText(
-                  text: 'Post: $post',
+                  text: showPostLabel ? 'Post: $post' : post,
                   fontSize: ScreenUtil().setSp(13),
                   color: fbSecondary,
                 ),

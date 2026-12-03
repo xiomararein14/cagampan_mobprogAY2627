@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:cagampan_mobprog/constants.dart';
 
-import '../widgets/notification.dart';
+import '../widgets/custom_info.dart';
 
 class NotificationScreen extends StatefulWidget {
   const NotificationScreen({super.key});
@@ -23,13 +23,13 @@ class _NotificationScreenState extends State<NotificationScreen> {
       'name': 'Jam Alfad',
       'post': 'Coffee Date',
       'description': 'Commented on your post.',
-      'avatarPath': 'assets/icons/jam.jpg',
+      'avatarPath': 'https://api.dicebear.com/9.x/avataaars/png?seed=Jam&eyes=default&mouth=smile&skinColor=ffdbb4',
     },
     {
       'name': 'Jenny Acabo',
       'post': 'Travel Diaries',
       'description': 'Shared your post.',
-      'avatarPath': 'assets/icons/jenny.jpg',
+      'avatarPath': '',
     },
     {
       'name': 'Trixie Acabo',
@@ -147,11 +147,11 @@ class _NotificationScreenState extends State<NotificationScreen> {
         itemBuilder: (context, index) {
           final notification = notifications[index];
 
-          return NotificationWidget(
+          return CustomInfo(
             name: notification['name']!,
             post: notification['post']!,
             description: notification['description']!,
-            avatarPath: notification['avatarPath']!,
+            avatarImage: notification['avatarPath'],
           );
         },
       ),
