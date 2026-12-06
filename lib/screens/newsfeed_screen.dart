@@ -9,6 +9,14 @@ class NewsfeedScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final List<Map<String, dynamic>> posts = [
       {
+        'userName': 'Xiomara Rein Cagampan',
+        'postContent': 'A little too relatable.',
+        'date': 'December 3, 2026',
+        'numOfLikes': 508,
+        'avatarPath': 'assets/icons/user.jpg',
+        'imagePath': 'assets/images/olivia.jpg',
+      },
+      {
         'userName': 'Charlotte Bennett',
         'postContent': 'Finding beauty in the little things.',
         'date': 'November 26, 2026',

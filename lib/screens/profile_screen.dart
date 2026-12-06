@@ -172,7 +172,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ],
               ),
               SizedBox(
-                height: ScreenUtil().setHeight(2000),
+                height: ScreenUtil().setHeight(2500),
                 child: TabBarView(children: [_posts(), _about(), _photos()]),
               ),
             ],
@@ -183,10 +183,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
   }
 
   /*
-   * Used both asset and network images to demonstrate
-   * the flexibility of the PostCard widget in displaying
-   * different image sources.
-   */
+ * Used both asset and network images to demonstrate
+ * the flexibility of the PostCard widget in displaying
+ * different image sources.
+ */
   Widget _posts() {
     return Column(
       children: [
@@ -196,7 +196,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           date: 'December 3, 2026',
           numOfLikes: 508,
           avatarPath: 'assets/icons/user.jpg',
-          imagePath: 'assets/images/olivia.jpg', // Image asset path
+          imagePath: 'assets/images/olivia.jpg',
         ),
         PostCard(
           userName: 'Xiomara Rein Cagampan',
@@ -207,11 +207,19 @@ class _ProfileScreenState extends State<ProfileScreen> {
         ),
         PostCard(
           userName: 'Xiomara Rein Cagampan',
+          postContent: 'Somewhere between the sea and serenity.',
+          date: 'November 30, 2026',
+          numOfLikes: 725,
+          avatarPath: 'assets/icons/user.jpg',
+          imagePath: 'assets/images/seaside.jpg',
+        ),
+        PostCard(
+          userName: 'Xiomara Rein Cagampan',
           postContent: 'Painting is poetry that is seen rather than felt, and poetry is painting that is felt rather than seen.',
           date: 'November 29, 2026',
           numOfLikes: 980,
           avatarPath: 'assets/icons/user.jpg',
-          imagePath: 'https://i.pinimg.com/1200x/7e/74/07/7e7407e9477d0d0253692e20c0995d8d.jpg', // Network image path
+          imagePath: 'https://i.pinimg.com/1200x/7e/74/07/7e7407e9477d0d0253692e20c0995d8d.jpg',
         ),
         PostCard(
           userName: 'Xiomara Rein Cagampan',
@@ -219,6 +227,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
           date: 'November 25, 2026',
           numOfLikes: 503,
           avatarPath: 'assets/icons/user.jpg',
+        ),
+        PostCard(
+          userName: 'Xiomara Rein Cagampan',
+          postContent: 'There is beauty in simplicity.',
+          date: 'November 23, 2026',
+          numOfLikes: 648,
+          avatarPath: 'assets/icons/user.jpg',
+          imagePath: 'assets/images/flower_art.jpg',
         ),
       ],
     );
